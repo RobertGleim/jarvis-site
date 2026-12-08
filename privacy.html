@@ -10,10 +10,10 @@
 <body>
 <main>
   <header><a href="./"><img src="logo.png" alt="JARVIS logo"></a><h1>Privacy</h1></header>
-  <p>Last updated: December 2, 2026</p>
+  <p>Last updated: December 7, 2026</p>
 
   <h2>Where your data goes</h2>
-  <p>JARVIS runs entirely on your own computer. There is no JARVIS server. We do not collect, store, sell or share any of your data.</p>
+  <p>JARVIS runs on your own computer, and your data stays there. We do not collect, store, sell or share any of your data. The one exception is the sign-in relay below, which passes a sign-in through and keeps nothing.</p>
 
   <h2>Google data JARVIS uses</h2>
   <ul>
@@ -46,6 +46,7 @@
 
   <h2>How sign-ins are stored</h2>
   <p>Google and TikTok sign-in tokens and mail passwords are encrypted with Windows' own protection (DPAPI) and saved only on your computer. They can't be read on any other machine.</p>
+  <p><strong>The sign-in relay.</strong> TikTok signs you in through JARVIS's TikTok app, whose secret key can't be kept on your computer. So when you connect TikTok, and when your sign-in is renewed (about every two hours while JARVIS posts), JARVIS sends the one-time sign-in code or renewal token, and its access code, to our relay. The relay adds the app's key, passes the request to TikTok and sends TikTok's answer straight back to your computer. It stores nothing and logs no tokens.</p>
 
   <h2>Removing access</h2>
   <p>Remove an account in JARVIS under Settings → Connections, and revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google) or in the TikTok app under Settings and privacy → Security → Manage app permissions (TikTok).</p>
