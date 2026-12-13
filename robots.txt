@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://robertgleim.github.io/jarvis-site/sitemap.xml

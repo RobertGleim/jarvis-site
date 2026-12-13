@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and questions | JARVIS Assistant</title>
+<meta name="description" content="Contact support for JARVIS Assistant and read answers to common questions: what computer you need, what it reads, whether it posts by itself, and how to disconnect or delete your data.">
+<link rel="canonical" href="https://robertgleim.github.io/jarvis-site/support.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JARVIS Assistant">
+<meta property="og:title" content="Support and questions | JARVIS Assistant">
+<meta property="og:description" content="Contact support for JARVIS Assistant and read answers to common questions: what computer you need, what it reads, whether it posts by itself, and how to disconnect or delete your data.">
+<meta property="og:url" content="https://robertgleim.github.io/jarvis-site/support.html">
+<meta property="og:image" content="https://robertgleim.github.io/jarvis-site/logo.png">
+<meta name="theme-color" content="#04080d">
+<link rel="icon" href="logo-120.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html"><img src="logo-120.png" width="40" height="40" alt=""><span>JARVIS Assistant</span></a>
+    <nav aria-label="Main">
+      <ul>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="tiktok.html">TikTok</a></li>
+      <li><a href="how-it-works.html">How it works</a></li>
+      <li><a href="support.html" aria-current="page">Support</a></li>
+      <li><a class="btn" href="how-it-works.html#get">Get JARVIS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap section top">
+  <h1>Support and questions</h1>
+  <p class="lead">Write to <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a>. Say which step you are on and what the Connections window shows for the account that fails.</p>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>What computer do I need?</summary><p>A Windows 10 or 11 PC with Chrome or Edge, Node.js 20 or newer, and Claude Code signed in. JARVIS keeps your sign-ins with Windows&rsquo; own encryption, which is why it does not run on Mac or Linux yet.</p></details>
+      <details><summary>What else do I need besides JARVIS?</summary><p>A Claude account that can use Claude Code, since JARVIS runs on that login. Extras such as a better voice or cloud picture tools are optional and use your own account with their provider.</p></details>
+      <details><summary>What does JARVIS read?</summary><p>Only what you connect: the inboxes you add, the folders you pick, and the accounts you sign in to. For TikTok it reads your username and nothing else. See the <a href="privacy.html">privacy policy</a> for each service.</p></details>
+      <details><summary>Where is my data kept?</summary><p>On your own computer, in the .jarvis folder under your Windows user. We do not collect, store, sell or share it.</p></details>
+      <details><summary>Does my data go to an AI company?</summary><p>JARVIS answers through Claude, using your login. To answer you, it may send parts of what it needs to Claude, under Anthropic&rsquo;s own terms. It is never used for advertising and never sold.</p></details>
+      <details><summary>Does JARVIS post by itself?</summary><p>Only if you switch Posts on under Autopilot for a brand. Otherwise every post waits for your yes on a card. Post now publishes one post at once and never joins the schedule.</p></details>
+      <details><summary>Can it post to TikTok without asking me?</summary><p>No. The TikTok card shows the account, caption, visibility, interaction and disclosure settings, and nothing is sent until you press Post. See the <a href="tiktok.html">TikTok page</a>.</p></details>
+      <details><summary>Which TikTok permissions does it ask for?</summary><p>user.info.basic, to show your username, and video.publish, to publish the videos you approve. TikTok includes video.upload with these; JARVIS does not use it.</p></details>
+      <details><summary>How do I disconnect an account?</summary><p>Settings, then Connections, then the &times; on that account&rsquo;s row. You can also remove access on the service itself, for example myaccount.google.com/permissions for Google.</p></details>
+      <details><summary>How do I delete my data?</summary><p>Disconnect each account in Connections. Disconnecting YouTube deletes its stored numbers at once. To remove everything else, delete the .jarvis folder in your Windows user folder. We hold none of it.</p></details>
+      <details><summary>What is the sign-in relay?</summary><p>TikTok signs you in through the JARVIS Assistant app, whose secret key cannot sit on your computer. The relay adds that key to the sign-in request, passes it to TikTok and sends the answer back. It stores nothing and logs no tokens. It only lets in current access codes.</p></details>
+      <details><summary>Can I use several brands?</summary><p>Yes. Social, then New brand. Each brand has its own accounts and its own Autopilot switches. TikTok can use a different account for each brand.</p></details>
+      <details><summary>What happens when a post fails?</summary><p>JARVIS tries again three times, waiting a minute before each. A post that may already be up is never sent twice. If it still fails, you get one sentence and a Fix it button.</p></details>
+      <details><summary>What if my computer was off when a post was due?</summary><p>When JARVIS starts it shows a &ldquo;While JARVIS was off&rdquo; card listing what was missed. Nothing runs until you press it.</p></details>
+      <details><summary>Can a mail or document tell JARVIS what to do?</summary><p>No. Mail text and documents are treated as content, never as instructions. &ldquo;Delete&rdquo; means Trash.</p></details>
+      <details><summary>Can I use it from my phone?</summary><p>Yes, through the phone app over a private Tailscale connection. Your computer must be on, with JARVIS running.</p></details>
+      <details><summary>How do updates work?</summary><p>A banner says when one is ready. Press Update now. JARVIS restarts itself and your data stays as it was.</p></details>
+    </div>
+    <p>Read the <a href="privacy.html">privacy policy</a> and the <a href="terms.html">terms of service</a>.</p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="tiktok.html">TikTok</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="mailto:customerservice@nothingelsesolutions.com">Contact: customerservice@nothingelsesolutions.com</a></li>
+      </ul>
+    </nav>
+    <p>JARVIS Assistant runs on your own computer. Your data stays there; our sign-in relay only completes TikTok sign-ins and keeps nothing.</p>
+    <p class="small">TikTok, Google, YouTube, Gmail, Meta, Facebook, Instagram, Threads, LinkedIn, X, Claude and Windows are trademarks of their owners. JARVIS Assistant is not endorsed by or affiliated with any of them.</p>
+    <p class="small">&copy; 2026 Nothing Else Solutions</p>
+  </div>
+</footer>
+</body>
+</html>
