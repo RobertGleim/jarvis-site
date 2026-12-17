@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy | JARVIS Assistant</title>
-<meta name="description" content="The JARVIS Assistant privacy policy: what Google, YouTube and TikTok data it uses, where it is kept, how sign-ins are stored and how to remove access.">
+<meta name="description" content="The JARVIS Assistant privacy policy: what information is collected, how TikTok, Google and YouTube data is used, where it is kept, who it is shared with, how long it is kept and your rights.">
 <link rel="canonical" href="https://robertgleim.github.io/jarvis-site/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JARVIS Assistant">
 <meta property="og:title" content="Privacy policy | JARVIS Assistant">
-<meta property="og:description" content="The JARVIS Assistant privacy policy: what Google, YouTube and TikTok data it uses, where it is kept, how sign-ins are stored and how to remove access.">
+<meta property="og:description" content="The JARVIS Assistant privacy policy: what information is collected, how TikTok, Google and YouTube data is used, where it is kept, who it is shared with, how long it is kept and your rights.">
 <meta property="og:url" content="https://robertgleim.github.io/jarvis-site/privacy.html">
 <meta property="og:image" content="https://robertgleim.github.io/jarvis-site/logo.png">
 <meta name="theme-color" content="#04080d">
@@ -34,52 +34,165 @@
 </header>
 <main id="main">
 <article class="wrap section top prose">
-  <h1>Privacy policy</h1><p>Last updated: December 7, 2026</p>
+  <h1>Privacy policy</h1>
+  <p>Effective date: December 17, 2026. Last updated: December 17, 2026.</p>
 
-  <h2>Where your data goes</h2>
-  <p>JARVIS Assistant (&ldquo;JARVIS&rdquo;) runs on your own computer, and your data stays there. We do not collect, store, sell or share any of your data. The one exception is the sign-in relay below, which passes a sign-in through and keeps nothing.</p>
+  <p>This Privacy Policy explains how Nothing Else Solutions (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) handles information in connection with JARVIS Assistant (&ldquo;JARVIS&rdquo;), the desktop software, the JARVIS phone companion, the JARVIS sign-in relay and this website (together, the &ldquo;Services&rdquo;). By using the Services you agree to this policy. If you do not agree, do not use the Services.</p>
 
-  <h2>Google data JARVIS uses</h2>
+  <h2 id="contents">Contents</h2>
+  <ol>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#how">How JARVIS works</a></li>
+    <li><a href="#collect">Information we collect</a></li>
+    <li><a href="#local">Information JARVIS handles on your computer</a></li>
+    <li><a href="#tiktok">TikTok data</a></li>
+    <li><a href="#google">Google data</a></li>
+    <li><a href="#youtube">YouTube data</a></li>
+    <li><a href="#use">How information is used</a></li>
+    <li><a href="#share">How information is shared</a></li>
+    <li><a href="#retention">How long information is kept</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#rights">Your rights and choices</a></li>
+    <li><a href="#delete">Disconnecting accounts and deleting data</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#transfers">International users</a></li>
+    <li><a href="#cookies">Cookies and tracking</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact us</a></li>
+  </ol>
+
+  <h2 id="summary">1. Summary</h2>
+  <ul>
+    <li>JARVIS runs on your own computer. The content of your accounts (videos, captions, email, files, account numbers) is processed there and is not sent to us.</li>
+    <li>We keep only what we need to sell and support JARVIS: your name, business name, email address, optional phone number and GitHub username, your access code and which add-ons it includes, and the messages you send to support.</li>
+    <li>Our sign-in relay passes TikTok sign-in requests between your computer and TikTok. It does not store or log tokens.</li>
+    <li>We do not sell personal information, and we do not use it for advertising.</li>
+  </ul>
+
+  <h2 id="how">2. How JARVIS works</h2>
+  <p>Each customer installs JARVIS on their own Windows computer. The customer connects their own accounts (for example TikTok, Google, YouTube, Instagram or Facebook). JARVIS then acts on those accounts from the customer's computer when the customer asks, or on a posting schedule the customer sets and approves. Requests to TikTok, Google and other platforms go directly from the customer's computer to that platform, except for the TikTok sign-in step described in <a href="#tiktok">section 5</a>.</p>
+
+  <h2 id="collect">3. Information we collect</h2>
+  <h3>Information you give us</h3>
+  <ul>
+    <li><strong>Customer details</strong>: when you get JARVIS, we record your name, business name, email address, optional phone number, optional GitHub username (used to give you access to software updates), your access code, the add-ons it includes and any notes about your setup.</li>
+    <li><strong>Support messages</strong>: what you write to us by email, including anything you attach.</li>
+  </ul>
+  <h3>Information collected by the sign-in relay</h3>
+  <p>When you connect TikTok, and when your TikTok sign-in is renewed, your computer sends our relay (hosted on Cloudflare Workers) the one-time authorization code or renewal token from TikTok and your JARVIS access code. The relay checks the access code, adds the JARVIS Assistant app's credentials, forwards the request to TikTok and returns TikTok's answer to your computer. To limit sign-in attempts to five a minute from one address, Cloudflare counts requests by IP address. The relay does not store the code, the tokens or your IP address, and we do not log request contents.</p>
+  <h3>Information collected by this website</h3>
+  <p>This website is hosted on GitHub Pages. We use no analytics, advertising tags or cookies. GitHub may record technical information such as your IP address when you visit, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+  <h3>Information we do not collect</h3>
+  <p>We do not receive your TikTok videos, captions, profile, followers, comments or messages; your email, files, calendar or contacts; your passwords; or usage statistics from the JARVIS software.</p>
+
+  <h2 id="local">4. Information JARVIS handles on your computer</h2>
+  <p>To do what you ask, the JARVIS software on your computer reads and stores data from the accounts you connect. This data stays in the JARVIS folder in your Windows user profile and is not sent to us. It includes:</p>
+  <ul>
+    <li>Sign-in tokens for each account you connect, encrypted with Windows Data Protection (DPAPI) so they can only be read by your Windows account on that computer.</li>
+    <li>Your posting plan, captions, the videos and images JARVIS makes or you add, and a record of what was posted where.</li>
+    <li>Performance numbers for your own posts (such as views and likes) where the platform provides them, used to show you what works.</li>
+    <li>Your settings, brand descriptions and notes you ask JARVIS to remember.</li>
+  </ul>
+  <p><strong>AI processing.</strong> JARVIS uses an AI model you set up (for example Anthropic's Claude through your own Claude Code login) to understand requests and write captions. To answer you, parts of the data above (such as a caption draft or an email you ask about) are sent from your computer to that model provider under its own terms and privacy policy. We do not receive this data.</p>
+  <p><strong>Google Drive.</strong> If you connect Google, JARVIS copies the posts and media it makes to folders in your own Google Drive.</p>
+
+  <h2 id="tiktok">5. TikTok data</h2>
+  <p>JARVIS connects to TikTok through the &ldquo;JARVIS Assistant&rdquo; app, using TikTok Login Kit and the Content Posting API. When you connect TikTok you see TikTok's own authorization screen and choose whether to allow access.</p>
+  <h3>What JARVIS accesses</h3>
+  <ul>
+    <li><strong>Basic profile information</strong> (scope <code>user.info.basic</code>): your TikTok open ID (an account number TikTok gives this app), username and display name, used only to show which account is connected and to name it on the posting screen.</li>
+    <li><strong>Creator information</strong> (returned by the Content Posting API): the privacy levels your account allows, whether comments, Duet and Stitch are available, and your maximum video length, used to show the correct choices on the posting screen before each post.</li>
+    <li><strong>Video posting</strong> (scopes <code>video.publish</code> and <code>video.upload</code>): to upload the video you approved, with the caption, privacy level, interaction settings and content disclosure you chose, to your own TikTok account, and to check whether the post finished.</li>
+  </ul>
+  <h3>What JARVIS does not access</h3>
+  <p>JARVIS does not read your followers, following list, likes, comments, direct messages, watch history, or other users' data on TikTok, and it does not download your existing videos.</p>
+  <h3>How TikTok data is used and stored</h3>
+  <ul>
+    <li>Videos and captions are sent directly from your computer to TikTok, and only after you confirm each post on the posting screen.</li>
+    <li>Your TikTok access token and refresh token are stored only on your computer, encrypted with DPAPI. They pass through our relay only while a sign-in is completed or renewed (see <a href="#collect">section 3</a>) and are not stored there.</li>
+    <li>Your open ID and username are kept on your computer while TikTok is connected and deleted when you disconnect.</li>
+    <li>TikTok data is never sold, never used for advertising, never shared with other users and never used to train AI models.</li>
+  </ul>
+  <h3>Removing TikTok access</h3>
+  <p>In JARVIS, open Settings &rarr; Connections and press &times; on the TikTok row. JARVIS asks TikTok to revoke its access and deletes the stored tokens and profile information from your computer. You can also remove access in the TikTok app under Settings and privacy &rarr; Security &rarr; Manage app permissions. TikTok's own handling of your data is covered by the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
+
+  <h2 id="google">6. Google data</h2>
+  <p>If you connect Google, JARVIS may use:</p>
   <ul>
     <li><strong>Gmail</strong>: to read, sort, draft and send email when you ask.</li>
-    <li><strong>Google Drive, Docs and Sheets</strong>: to find and read your files, to create or edit documents and sheets when you ask, and to put your brand's sheets and videos in its folders, including folders you made yourself. JARVIS does not delete your files.</li>
-    <li><strong>Google Analytics</strong>: read only, to show your website numbers.</li>
+    <li><strong>Google Drive, Docs and Sheets</strong>: to find and read your files, to create or edit documents and sheets when you ask, and to save your brand's sheets, posts and videos to its folders. JARVIS does not delete your files.</li>
     <li><strong>Google Calendar</strong>: to tell you what is on your calendar, and to add, change or (after you confirm) delete events when you ask.</li>
-    <li><strong>YouTube</strong>: see the YouTube section below.</li>
+    <li><strong>Google Analytics</strong>: read only, to show your website numbers.</li>
   </ul>
+  <p>JARVIS's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used for advertising, not sold, not used to train AI models, and not read by people except with your permission, for security, or to comply with law.</p>
 
-  <h2 id="youtube">YouTube</h2>
+  <h2 id="youtube">7. YouTube data</h2>
   <p>JARVIS uses YouTube API Services. By connecting YouTube you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of the data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. With your permission, JARVIS:</p>
   <ul>
-    <li><strong>Uploads</strong> the short videos you have scheduled or approved to your own channel, with the title and description you wrote.</li>
-    <li><strong>Reads your own channel's numbers</strong>: its name, subscriber count, and the views, likes and comment counts of your recent videos, to show you which posts work best on a private dashboard. It reads counts only, never the text of comments.</li>
-    <li><strong>Searches public YouTube videos</strong> on your brand's topic (titles, channel names and view counts) to find what is popular, so it can suggest better videos. This is public information about public videos.</li>
+    <li><strong>Uploads</strong> the videos you have scheduled or approved to your own channel, with the title and description you wrote.</li>
+    <li><strong>Reads your own channel's numbers</strong>: its name, subscriber count, and the view, like and comment counts of your recent videos, to show you which posts work best. It reads counts only, never the text of comments.</li>
+    <li><strong>Searches public YouTube videos</strong> on your brand's topic (titles, channel names and view counts) to suggest better videos.</li>
   </ul>
-  <p>JARVIS does not read your viewing history, subscriptions, comment text, private videos of other channels, or any other user's account data.</p>
-  <p><strong>What is stored, and for how long.</strong> Everything stays on your own computer; nothing is sent to us. Your channel's numbers are saved for up to 120 days to draw trend lines, then deleted automatically. The popular-video research is replaced every week, so none of it is kept longer than about a week. JARVIS works out its own figures from these numbers (such as an engagement rate) only to show them to you.</p>
-  <p><strong>Deleting YouTube data.</strong> Disconnecting YouTube in JARVIS (Settings → Connections → the YouTube row → ×) deletes the stored numbers for that channel at once. You can also remove JARVIS's access at any time at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>; then disconnect it in JARVIS as well so the stored numbers are deleted too.</p>
-  <p>JARVIS does not place cookies or tracking on any device, and it never shows YouTube data to anyone but you.</p>
-  <p>This data is fetched directly from Google to your computer. To answer you, JARVIS may send parts of it to the AI model you have set up (such as Anthropic's Claude), under that provider's own terms. It is never used for advertising and never sold.</p>
+  <p>JARVIS does not read your viewing history, subscriptions, comment text, or other channels' private data. Your channel's numbers are kept on your computer for up to 120 days to draw trend lines, then deleted automatically; the public-video research is replaced every week. Disconnecting YouTube in Settings &rarr; Connections deletes the stored numbers for that channel at once. You can also remove access at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.</p>
 
-  <h2 id="tiktok">TikTok data JARVIS uses</h2>
+  <h2 id="use">8. How information is used</h2>
+  <p>We use the information we hold (section 3) to:</p>
   <ul>
-    <li><strong>Basic profile</strong> (user.info.basic): your TikTok username, to show which account is connected.</li>
-    <li><strong>Video posting</strong> (video.publish): to upload and publish the videos you have approved, with their captions, to your own TikTok account.</li>
+    <li>issue and check your access code and give you the add-ons and updates you are entitled to;</li>
+    <li>complete and renew TikTok sign-ins through the relay;</li>
+    <li>answer support requests and tell you about important changes to the Services or these policies;</li>
+    <li>protect the Services against abuse, such as guessing access codes; and</li>
+    <li>comply with law.</li>
   </ul>
-  <p>JARVIS does not read your followers, messages, comments or other users' data on TikTok. Videos and captions go directly from your computer to TikTok.</p>
+  <p>Where the GDPR or UK GDPR applies, our legal bases are performance of our contract with you (providing the Services), our legitimate interests (security and abuse prevention, support), and compliance with legal obligations.</p>
 
-  <h2>How sign-ins are stored</h2>
-  <p>Google and TikTok sign-in tokens and mail passwords are encrypted with Windows' own protection (DPAPI) and saved only on your computer. They can't be read on any other machine.</p>
-  <p><strong>The sign-in relay.</strong> TikTok signs you in through JARVIS's TikTok app, whose secret key can't be kept on your computer. So when you connect TikTok, and when your sign-in is renewed (about every two hours while JARVIS posts), JARVIS sends the one-time sign-in code or renewal token, and its access code, to our relay. The relay adds the app's key, passes the request to TikTok and sends TikTok's answer straight back to your computer. It stores nothing and logs no tokens.</p>
+  <h2 id="share">9. How information is shared</h2>
+  <p>We do not sell or rent personal information, and we do not share it for cross-context behavioral advertising. We share information only:</p>
+  <ul>
+    <li><strong>With service providers</strong> that run parts of the Services for us under their own security and privacy terms: Cloudflare (sign-in relay), GitHub (this website and software updates) and our email provider (support).</li>
+    <li><strong>With the platforms you connect</strong>, from your computer, when you ask JARVIS to act on them (for example posting a video to TikTok).</li>
+    <li><strong>With the AI model provider you set up</strong>, from your computer, as described in section 4.</li>
+    <li><strong>For legal reasons</strong>: when required by law, subpoena or court order, or to protect the rights, property or safety of our customers, the public or us.</li>
+    <li><strong>In a business transfer</strong>: if Nothing Else Solutions is involved in a merger, acquisition or sale of assets, customer information may transfer under this policy, and we will tell you before it becomes subject to a different policy.</li>
+  </ul>
 
-  <h2>Removing access</h2>
-  <p>Remove an account in JARVIS under Settings → Connections, and revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google) or in the TikTok app under Settings and privacy → Security → Manage app permissions (TikTok).</p>
+  <h2 id="retention">10. How long information is kept</h2>
+  <ul>
+    <li><strong>Customer details and access codes</strong>: while you are a customer, then up to 3 years for accounting, tax and legal purposes, unless you ask us to delete them sooner and the law allows it.</li>
+    <li><strong>Support emails</strong>: up to 2 years after the issue is closed.</li>
+    <li><strong>Relay requests</strong>: not stored; Cloudflare's rate-limit counters expire within one minute.</li>
+    <li><strong>Data on your computer</strong>: kept until you delete it, disconnect the account or uninstall JARVIS, except YouTube numbers (120 days) and research (one week) as described above.</li>
+  </ul>
 
-  <h2>Google API Services User Data Policy</h2>
-  <p>JARVIS's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <h2 id="security">11. Security</h2>
+  <p>Sign-in tokens and passwords on your computer are encrypted with Windows Data Protection. The JARVIS interface accepts connections only from your own computer (and your paired phone over your private network). The TikTok app secret is never shipped with the software; it is held only by the relay, which accepts only current access codes and limits sign-in attempts. All connections to TikTok, Google and the relay use HTTPS. No method of transmission or storage is completely secure, but we work to protect your information and will notify you and the authorities as required by law if a breach affects it.</p>
 
-  <h2>Contact</h2>
-  <p>Write to <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a>. You can also use the support email shown on the Google or TikTok sign-in screen for this app.</p>
+  <h2 id="rights">12. Your rights and choices</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal information, to object to or restrict its processing, and to withdraw consent. California residents have the right to know what personal information we collect, use and disclose, to request deletion and correction, and not to be discriminated against for using these rights; we do not sell or share personal information as defined by the CCPA. To use any of these rights, email <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a>. We will verify the request using the email address on file and answer within 30 days (45 days where the law allows). You may also complain to your local data protection authority.</p>
+  <p>Because data from your connected accounts stays on your computer, you control it directly: you can disconnect accounts and delete it at any time, as described below.</p>
+
+  <h2 id="delete">13. Disconnecting accounts and deleting data</h2>
+  <ul>
+    <li><strong>One account</strong>: Settings &rarr; Connections &rarr; &times; on that account's row. JARVIS revokes access where the platform allows it and deletes the stored sign-in.</li>
+    <li><strong>Everything on your computer</strong>: uninstall JARVIS and delete the <code>.jarvis</code> folder in your Windows user folder.</li>
+    <li><strong>What we hold</strong>: email <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a> and ask us to delete your customer details. Your access code stops working when they are deleted.</li>
+    <li><strong>At the platform</strong>: TikTok (Settings and privacy &rarr; Security &rarr; Manage app permissions), Google (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>), Meta (Settings &rarr; Apps and websites).</li>
+  </ul>
+
+  <h2 id="children">14. Children</h2>
+  <p>The Services are for businesses and adults aged 18 or older. They are not directed to children, and we do not knowingly collect information from anyone under 18. If you believe a child has given us information, contact us and we will delete it.</p>
+
+  <h2 id="transfers">15. International users</h2>
+  <p>We are based in the United States. Information we hold may be processed in the United States and in other countries where our service providers operate, which may have different data protection laws. Where required, we rely on appropriate safeguards such as standard contractual clauses offered by those providers.</p>
+
+  <h2 id="cookies">16. Cookies and tracking</h2>
+  <p>This website and the JARVIS software use no cookies for tracking, no analytics and no advertising identifiers. JARVIS's interface stores settings and chat history in your own browser's local storage on your computer. JARVIS does not respond to &ldquo;Do Not Track&rdquo; signals because it does not track you.</p>
+
+  <h2 id="changes">17. Changes to this policy</h2>
+  <p>We may update this policy. The date at the top shows the latest version. If a change materially affects how we handle your information, we will email customers before it takes effect. Continuing to use the Services after a change means you accept it.</p>
+
+  <h2 id="contact">18. Contact us</h2>
+  <p>Nothing Else Solutions<br>Email: <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a><br>Website: <a href="https://robertgleim.github.io/jarvis-site/">robertgleim.github.io/jarvis-site</a></p>
 </article>
 </main>
 <footer class="foot">
